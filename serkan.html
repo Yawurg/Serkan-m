@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Yağmur & Serkan</title>
+    <style>
+        body {
+            margin: 0;
+            background: black;
+            color: white;
+            font-family: "Times New Roman", serif;
+            text-align: center;
+        }
+        .login {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        input {
+            padding: 10px;
+            font-size: 18px;
+            text-align: center;
+            background: black;
+            color: white;
+            border: 1px solid white;
+        }
+        button {
+            margin-top: 10px;
+            padding: 10px 20px;
+            background: white;
+            color: black;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .content {
+            display: none;
+            padding: 40px;
+        }
+        .gallery p {
+            margin: 20px 0;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+<div class="login" id="login">
+    <h1>Giriş</h1>
+    <p>Şifreyi biliyorsan kalbime de girebilirsin.</p>
+    <input type="password" id="password" placeholder="••••">
+    <button onclick="check()">Giriş</button>
+</div>
+
+<div class="content" id="content">
+    <h1>2026’ya Girerken</h1>
+    <p>
+        2025’e de beraber girdik.  
+        Uzak mesafede olsak da kalbimiz hiç uzak olmadı.  
+        Bu yıl askerlik vardı, sabır vardı, özlem vardı…  
+        Ama en çok da <b>biz</b> vardık.
+    </p>
+
+    <p>
+        Bu site, yılbaşında sana küçük bir hatıra.  
+        Günler geçiyor ama sana olan sevgim eksilmiyor.
+    </p>
+
+    <h2>🤍</h2>
+
+    <div class="gallery">
+        <p>Burada bizim bir fotoğrafımız olacak.</p>
+        <p>Burada hayalimiz olacak.</p>
+    </div>
+
+    <p><i>— Yağmur</i></p>
+</div>
+
+<script>
+function check() {
+    if (document.getElementById("password").value === "0101") {
+        document.getElementById("login").style.display = "none";
+        document.getElementById("content").style.display = "block";
+    } else {
+        alert("Şifre yanlış 💔");
+    }
+}
+</script>
+
+</body>
+</html>
